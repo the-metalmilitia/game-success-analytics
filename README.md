@@ -160,25 +160,25 @@ The models are evaluated independently for commercial success and critical recep
 
 ### Scores
 
-Commercial Success RF R2: 0.750
-Critical Success RF R2: 0.727
+- Commercial Success RF R2: 0.750
+- Critical Success RF R2: 0.727
 
-Commercial Success XGBoost R2: 0.772
-Critical Success XGBoost R2: 0.746
+- Commercial Success XGBoost R2: 0.772
+- Critical Success XGBoost R2: 0.746
 ----------
 
-Commercial Success RF MAE: 1.020
-Critical Success RF MAE: 0.082
+- Commercial Success RF MAE: 1.020
+- Critical Success RF MAE: 0.082
 
-Commercial Success XGBoost MAE: 1.019
-Critical Success XGBoost MAE: 0.079
+- Commercial Success XGBoost MAE: 1.019
+- Critical Success XGBoost MAE: 0.079
 ----------
 
-Commercial Success RF RMSE: 1.925
-Critical Success RF RMSE: 0.127
+- Commercial Success RF RMSE: 1.925
+- Critical Success RF RMSE: 0.127
 
-Commercial Success XGBoost RMSE: 1.862
-Critical Success XGBoost RMSE: 0.122
+- Commercial Success XGBoost RMSE: 1.862
+- Critical Success XGBoost RMSE: 0.122
 
 ---
 
