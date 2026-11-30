@@ -1,4 +1,5 @@
 import ast
+import numpy as np
 from datetime import datetime
 from utils.config import GAME_PRICE_BIN, GAME_PRICE_LABELS
 
@@ -68,6 +69,9 @@ class GameSuccessInference:
 
         features = pd.concat([features, genres_df, categories_df, tags_df], axis=1)
         features = features.reindex(columns=self.feature_columns_encoder, fill_value=0)
+
+        if 'game_age' in features.columns:
+            features = features.drop(columns=['game_age'])
         
         return features
 
@@ -79,6 +83,6 @@ class GameSuccessInference:
         critical_prediction = self.critical_model.predict(features)[0]
 
         return {
-            'commercial': commercial_prediction,
-            'critical': critical_prediction
+            'commercial': np.expm1(commercial_prediction),
+            'critical': np.expm1(critical_prediction)
         }
