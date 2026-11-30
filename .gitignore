@@ -10,10 +10,6 @@ venv/
 env/
 
 # Data & generated artifacts
-data/raw/*
-data/processed/*
-outputs/*
-models/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !outputs/.gitkeep
@@ -31,3 +27,4 @@ models/*
 Thumbs.db
 .vscode/
 .idea/
+data/raw/steam_games.csv
