@@ -31,7 +31,7 @@ class FeatureEngineering:
 
 #Binning prices.
     def bin_prices(self):
-        self.df['price_category'] = pd.cut(self.df['price'], bins=list(GAME_PRICE_BIN), labels=list(GAME_PRICE_LABELS))
+        self.df['price_category'] = pd.cut(self.df['price'], bins=list(GAME_PRICE_BIN), labels=list(GAME_PRICE_LABELS), right=False)
         self.df['price_category'] = self.df['price_category'].apply(lambda x: x if isinstance(x, str)
                                                                     else "MicroIndie")
         print('\nAdded price_category')

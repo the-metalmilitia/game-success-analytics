@@ -61,10 +61,12 @@ def feature_engineering():
 
 def xgb_model_investigation(model_compare: ModelComparision):
     model_compare.feature_scoring_xgb()
+    global XGB_COMM, XGB_CRIT, RF_COMM, RF_CRIT
+    XGB_COMM, XGB_CRIT, RF_COMM, RF_CRIT = model_compare.build_models()
 
 
 def build_rf_xgb(model_compare: ModelComparision, model_save: Model_Saver):
-    XGB_COMM, XGB_CRIT, RF_COMM, RF_CRIT = model_compare.build_models()
+    global XGB_COMM, XGB_CRIT, RF_COMM, RF_CRIT
     model_save.save_models(XGB_COMM, XGB_CRIT,
                             OUTPUT_DIR/'models/commercial_model.joblib',
                             OUTPUT_DIR/'models/critical_model.joblib')
@@ -84,7 +86,7 @@ def train_model():
    # preprocessing(df)
     
 #Feature Engineering
-    # feature_engineering()
+    feature_engineering()
     
 #XGB Model Investigation
     model_compare = ModelComparision(PROCESSED_DATA_DIR / 'features.csv', report_path=OUTPUT_DIR / 'reports/xgb_model_investigation.md')

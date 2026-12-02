@@ -5,8 +5,9 @@
 Prices have been binned on the basis of standard price divisions on Steam. The bins are as given below:
 Free to Play: $0
 Micro Indie: $0.1 - $9.9
-Standard Tier: $10.0 - $29.9
-Upper Tier: $30.0 - $49.99
+Standard Tier: $10.0 - $19.9
+Upper Tier: $20.0 - $29.99
+Premium Tier: $30 and above
 
 The value will be stored in price_category column and will be fed to the correlation matrix and the model along with the prices.
 
@@ -84,28 +85,28 @@ An R2 accuracy of more than 65 or 70, should be a decent acceptance point.
 ## Model Commercial Success Feature Importance Results
         Top 10 Features:
         
-price: 35.620%
-game_age: 31.260%
-tags_Singleplayer: 7.213%
-supported_languages_count: 5.159%
-tags_Action: 2.522%
-tags_Casual: 1.290%
-release_month: 0.811%
-categories_Single-player: 0.682%
-categories_Steam Trading Cards: 0.596%
-categories_Steam Achievements: 0.596%
+price: 36.896%
+tags_Indie: 10.768%
+tags_Free to Play: 9.692%
+supported_languages_count: 5.906%
+tags_Action: 4.524%
+tags_Singleplayer: 3.487%
+release_month: 3.354%
+tags_Casual: 2.286%
+categories_Playable without Timed Input: 1.236%
+tags_Adventure: 0.956%
         
 
 ## Model Critical Success Feature Importance Results
         Top 10 Features:
         
-tags_Singleplayer: 25.168%
-game_age: 19.093%
-tags_Action: 8.085%
-tags_Casual: 4.841%
-tags_Adventure: 3.034%
-categories_Steam Achievements: 2.852%
-price: 1.921%
-release_month: 1.484%
-supported_languages_count: 1.407%
-tags_Strategy: 1.376%
+tags_Singleplayer: 25.198%
+tags_Indie: 14.363%
+tags_Action: 7.786%
+tags_Casual: 6.366%
+tags_Adventure: 3.608%
+categories_Steam Achievements: 2.930%
+price: 2.627%
+tags_Strategy: 2.333%
+release_month: 1.951%
+supported_languages_count: 1.488%

@@ -45,12 +45,17 @@ class GameSuccessInference:
 
         features = pd.DataFrame([row])
 
-        price_category = pd.cut([row['price']], bins=list(GAME_PRICE_BIN), labels=list(GAME_PRICE_LABELS))
+        price_category = pd.cut([row['price']], bins=list(GAME_PRICE_BIN), labels=list(GAME_PRICE_LABELS))[0]
 
         if pd.isna(price_category) or isinstance(row['price'], str):
             price_category = 'MicroIndie'
 
-        price_features = self.bin_prices_encoder.transform([price_category])
+        if(pd.isna(price_category)):
+            raise ValueError("Unable to determine price category.")
+
+        price_category = str(price_category)
+        price_features = self.bin_prices_encoder.transform([[price_category]])
+        print(self.bin_prices_encoder.classes_)
         price_df = pd.DataFrame(price_features, columns=[f'price_category_{label}'
                                                          for label in self.bin_prices_encoder.classes_],)
 

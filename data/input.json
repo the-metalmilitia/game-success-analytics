@@ -1,8 +1,8 @@
 {
-    "price": 19.99,
-    "release_date": "2026-09-15",
-    "genres": ["Action", "Indie"],
-    "categories": ["Single-player", "Steam Achievements"],
-    "tags": ["Action", "Indie", "Singleplayer"],
-    "supported_languages": ["English", "French"]
+    "price": 39.99,
+    "release_date": "2017-07-27",
+    "genres": ["Action"],
+    "categories": ["Single-player", "Multi-player", "PvP", "Online PvP", "Co-op", "Online Co-op", "Steam Achievements", "Family Sharing"],
+    "tags": ["FPS", "Singleplayer", "Multiplayer", "Shooter", "Action", "War", "Military", "First-Person", "Controller", "Violent", "Story Rich", "Remake", "Co-op", "Classic", "Stealth", "Gore", "Casual", "Zombies", "World War II", "Atmospheric"],
+    "supported_languages": ["English", "French", "Italian", "German", "Spanish - Spain", "Japanese", "Korean", "Polish", "Portuguese - Brazil", "Russian", "Simplified Chinese", "Traditional Chinese"]
 }

@@ -1,3 +1,4 @@
+from contextlib import asynccontextmanager
 from datetime import date, datetime
 import json
 
@@ -6,6 +7,21 @@ from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from gamesuccessinference import GameSuccessInference
+
+inference = GameSuccessInference()
+
+# def load_at_start():
+#     global inference
+#     inference = GameSuccessInference()
+
+
+# @asynccontextmanager
+# async def lifespan(app: FastAPI):
+#      load_at_start()
+#      yield
+#      print("Shutting down...")
+
+
 
 app = FastAPI(docs_url='/')
 
@@ -50,7 +66,7 @@ class GameData(BaseModel):
 def read_root():
     return {'message': 'Welcome to Game Success Analysis Simulation!'}
 
-@app.post("/datasubmission/")
+@app.post("/predict/")
 async def post_game_data(data: GameData):
     print("CHECKING BUSINESS LOGIC...")
 
@@ -70,7 +86,6 @@ async def post_game_data(data: GameData):
     return predict_game_success(data.model_dump_json())
 
 def predict_game_success(data: str):
-    inference = GameSuccessInference()
     game_dict = json.loads(data)
     predictions = inference.predict(game_dict)
     return {'estimated_owners': round(float(predictions['commercial']), 2), 'predicted_wilson_score_pct': round(float(predictions['critical']*100), 2)}
