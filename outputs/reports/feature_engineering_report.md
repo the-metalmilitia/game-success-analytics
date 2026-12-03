@@ -85,15 +85,15 @@ An R2 accuracy of more than 65 or 70, should be a decent acceptance point.
 ## Model Commercial Success Feature Importance Results
         Top 10 Features:
         
-price: 36.896%
+price: 36.868%
 tags_Indie: 10.768%
 tags_Free to Play: 9.692%
-supported_languages_count: 5.906%
-tags_Action: 4.524%
+supported_languages_count: 5.911%
+tags_Action: 4.525%
 tags_Singleplayer: 3.487%
 release_month: 3.354%
 tags_Casual: 2.286%
-categories_Playable without Timed Input: 1.236%
+categories_Playable without Timed Input: 1.234%
 tags_Adventure: 0.956%
         
 
@@ -101,12 +101,12 @@ tags_Adventure: 0.956%
         Top 10 Features:
         
 tags_Singleplayer: 25.198%
-tags_Indie: 14.363%
-tags_Action: 7.786%
-tags_Casual: 6.366%
-tags_Adventure: 3.608%
-categories_Steam Achievements: 2.930%
-price: 2.627%
-tags_Strategy: 2.333%
-release_month: 1.951%
-supported_languages_count: 1.488%
+tags_Indie: 14.371%
+tags_Action: 7.787%
+tags_Casual: 6.368%
+tags_Adventure: 3.611%
+categories_Steam Achievements: 2.935%
+tags_Strategy: 2.332%
+price: 2.021%
+release_month: 1.948%
+supported_languages_count: 1.512%
