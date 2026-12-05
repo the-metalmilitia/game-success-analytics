@@ -6,6 +6,10 @@ This is the dataset used to train the AI: https://www.kaggle.com/datasets/fronko
 
 Rather than being a notebook-based project, this repository is developed as a modular Python application following software engineering best practices, with a trained ML pipeline exposed through a REST API using FastAPI.
 
+You can test the build on Render here: https://game-success-analytics.onrender.com/#/default/post_game_data_predict__post
+
+Note: Since it's a free plan on Render, the server spins down after some time, so your first attempt might take a moment before yielding results.
+
 ---
 
 ## 📖 Project Overview
